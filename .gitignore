@@ -1,0 +1,4 @@
+weather_monitoring_dashboard/.streamlit/secrets.toml
+
+__pycache__/
+*.pyc
