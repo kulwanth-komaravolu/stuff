@@ -41,7 +41,7 @@ def plot_temperature_trend(today_temp, historical_data):
     plt.figure(figsize=(8, 4))
     plt.plot(dates, temperatures, marker="o", linestyle="-", color="b")
     plt.xlabel("Date")
-    plt.ylabel("Avg temperature (C)")
+    plt.ylabel("Avg temperature (°C)")
     plt.title(f"Temperature Trend: Last {len(historical_data)} days & Today")
     plt.xticks(rotation=45)
     plt.grid(True)
@@ -67,7 +67,7 @@ def main():
         if weather_data and "current" in weather_data and "location" in weather_data:
             st.subheader(f"Current Weather in {weather_data['location']['name']}")
             today_temp = weather_data["current"]["temperature"]
-            st.metric(label="Temperature (C)", value=f"{today_temp} C")
+            st.metric(label="Temperature (°C)", value=f"{today_temp} °C")
             st.metric(
                 label="Humidity (%)", value=f"{weather_data['current']['humidity']}"
             )

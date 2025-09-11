@@ -1,0 +1,17 @@
+plt.plot(x, y, linewidth=1.0, linestyle=":", color='g', alpha=0.8, marker='o', markersize=8)
+plt.plot(x, y, linewidth=1.0, linestyle="-", color='r', alpha=0.8, marker='X')
+plt.plot(x, y, linewidth=1.0, linestyle=":", color='k', alpha=0.8, marker='>')
+
+for i in range(len(x)):
+plt.annotate(f"({x[i], {y[i]})",
+    (xi, yi, textcoords="offset points",
+    xytext=(0, 10), # offset text above the marker)
+    ha = "center"
+)
+
+plt.bar(names, values, color=bar_colors, width=0.5)
+plt.barh()
+plt.pie(values, labels=label, autopct="%1.1f%%", shadow=False, startangle=90, explode)
+
+plt.stackplot()
+plt.hist()
