@@ -1,0 +1,14 @@
+# Ignore .streamlit
+weather_monitoring_dashboard/.streamlit/secrets.toml
+
+# Ignore pycache
+__pycache__/
+*.pyc
+
+# Ignore uv
+uv.lock
+pyproject.toml
+.python-version
+
+# Ignore _
+.ipynb_checkpoints
